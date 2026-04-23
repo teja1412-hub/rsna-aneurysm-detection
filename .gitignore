@@ -7,8 +7,8 @@ processed_test/
 processed_512/
 
 #temp - README and docs
-docs/
-README.md
+# docs/
+# README.md
 
 # Model weights — large binary files
 *.pth

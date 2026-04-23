@@ -1,0 +1,30 @@
+# Raw dataset — 200GB, never push this
+rsna-intracranial-aneurysm-detection/
+
+# Processed PNGs — large, reproducible from preprocessing
+processed/
+processed_test/
+processed_512/
+
+#temp - README and docs
+docs/
+README.md
+
+# Model weights — large binary files
+*.pth
+*.pt
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# System
+.DS_Store
+*.log
+
+# Large output files
+*.zip
+

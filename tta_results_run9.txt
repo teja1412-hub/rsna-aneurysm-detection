@@ -1,0 +1,20 @@
+=== TTA Evaluation Results (n_aug=8) ===
+
+Overall AUROC (Aneurysm Present): 0.6958
+Mean per-location AUROC: 0.6013
+
+Per-location AUROC:
+  Aneurysm Present                             : 0.6958
+  Left Infraclinoid ICA                        : 0.3582
+  Right Infraclinoid ICA                       : 0.6910
+  Left Supraclinoid ICA                        : 0.5067
+  Right Supraclinoid ICA                       : 0.5248
+  Left MCA                                     : 0.6281
+  Right MCA                                    : 0.5388
+  Anterior Communicating                       : 0.6366
+  Left ACA                                     : 0.5590
+  Right ACA                                    : 0.5955
+  Left Posterior Communicating                 : 0.6969
+  Right Posterior Communicating                : 0.7822
+  Basilar Tip                                  : 0.7114
+  Other Posterior                              : 0.4937

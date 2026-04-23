@@ -1,0 +1,20 @@
+=== Final Validation Results ===
+
+Overall AUROC (Aneurysm Present): 0.640611085521265
+Mean per-location AUROC: 0.5854
+
+Per-location AUROC:
+  Aneurysm Present                        : 0.6406
+  Left Infraclinoid ICA                   : 0.4085
+  Right Infraclinoid ICA                  : 0.7172
+  Left Supraclinoid ICA                   : 0.6361
+  Right Supraclinoid ICA                  : 0.5171
+  Left MCA                                : 0.5918
+  Right MCA                               : 0.5884
+  Anterior Communicating                  : 0.6855
+  Left ACA                                : 0.4624
+  Right ACA                               : 0.4608
+  Left Posterior Communicating            : 0.6505
+  Right Posterior Communicating           : 0.6266
+  Basilar Tip                             : 0.7244
+  Other Posterior                         : 0.4859
